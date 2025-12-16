@@ -1,8 +1,6 @@
-fastapi
-uvicorn[standard]
+streamlit
 pandas
 numpy
-python-multipart
-pydantic
-# optionally prophet - if you want better accuracy on your deployed host
-# prophet
+requests
+joblib
+scikit-learn
